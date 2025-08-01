@@ -1,6 +1,12 @@
 # Target Selecting
 * Endstone does not support native target selecting, thus this section will go over how PrimeBDS tackles this. Nearly all commands, when available, will support @a @r @s and @p target selectors. Currently, only name, type, x, y, z, and r are supported filters. You cannot use != in the filters yet. Some commands have target selectors disable be default due to use-case. This section will be updated as needed until PrimeBDS supports target selecting fully.
 
+# Scripts & Command Blocks
+* All commands should currently support both command blocks and Script API (it will register as a server ran command in this case).
+
+# Command Overrides
+* PrimeBDS takes the liberty of including permissions from vanilla Minecraft and Endstone to fill more like an overall improvement while not taking away existing functionality. For example, /op will still function as normal but will also apply the necessary changes as if ran through the /setrank command. This applies to Endstone's /ban and /unban as well as Minecraft's /kick command for the default "mod" rank.
+
 # User
 * /playtime [leaderboard: bool]
    * Displays the users playtime or optionally the top 10 highest playtimes on the leaderboard.
@@ -35,3 +41,20 @@
    * This command will reload all addon-based scripts and skip Endstone plugins. This command has a useful alias (/rs or /rscripts).
 * /send <player: player> <ip: string> <port: int>
    * An improved variant of the transfer command. Unlike /transfer, this command is available to operators, able to utilize target selectors, and avoid invalid ip and port inputs. 
+* /setrank <player: player> <rank: default|operator> (subject to change)
+   * Sets both the public facing and internal rank of a target player. PrimeBDS has an internal permissions system and allows certain ranks to have permissions even if they do not have operator. This combines existing permissions from both Endstone and vanilla Minecraft. This command overrides /op and /deop.
+* /updatepacks resource <subaction: version|uuid>
+* /updatepacks behavior
+   * Through Mojang's official npm library, you are able to update behavior packs in-game. In addition, you can update the version number or UUID of all resource packs. This will force any players that join the server after restart to redownload packs. UUIDs generated from this command is always randomly generated and should not cause conflicts. 
+* /viewscriptprofiles
+   * In-game, you are able to view the CPU PROFILES generated when testing script performance using /script or similar debuggers.
+* /world delete <name: string> [delete_files: bool]
+* /world create <name: string>
+* /world list
+* /world send <name: string> <player: player>
+* /world comd <name: string> <command: string>
+   * Manages the multiworld module of the plugin. You are able to create sub-worlds, delete sub-worlds, list all available worlds, send commands from the main world to sub-worlds, and transfer to any available world. You must use /world cmd to send commands from the terminal or in-game to another world. All worlds are managed within the modules section of the config. This command and the module is disabled by default.
+* /primebds <subaction: configuration_path> 
+   * The configuration path auto-fills and allows you to input values, strings, booleans, or any value into the config in-game. Configuration options can be edited in it's entirety in-game. However, you cannot add new configuration options in-game and will have to do so manually. This would be the case for things like modifying combat logic as well as multiworld.
+
+## Moderation
