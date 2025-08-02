@@ -58,3 +58,37 @@
    * The configuration path auto-fills and allows you to input values, strings, booleans, or any value into the config in-game. Configuration options can be edited in it's entirety in-game. However, you cannot add new configuration options in-game and will have to do so manually. This would be the case for things like modifying combat logic as well as multiworld.
 
 ## Moderation
+* /clearchat
+   * Adds 100 new lines to the chat to remove immediate messages
+* /globalmute
+   * Players without the permission "primebds.globalmute.exempt" are unable to speak. Operators currently have this permission.
+* /enderchest <player: player>
+   * Allows you to view another player's ender chest.
+* /invsee <player: player>
+   * Allows you to view another player's inventory.
+* /punishments <player: player> [page: int]
+   * Allows you to view a player's punishment history.
+* /modspy [toggle: bool]
+   * Toggles global moderation logs. This is enabled by default for "mod" rank and higher.
+* /socialspy [toggle: bool]
+   * Enables you to view private messages sent by other players.
+* /vanish
+   * Hides your presence within the server. This command is currently in beta and does not remove users from the playerlist or prevent interactions with items or projectiles. However, you are immune from damage while vanished.
+* /mute <player: player> [reason: message]
+   * Permanently mutes a player.
+* /unmute <player: player> 
+   * Unmutes a player.
+* /tempmute <player: player> <duration: int> <time: second|minute|hour|day|week|month|year> [reason: message]
+   * Temporarily mutes a player. This cancels private messages as well as global chat.
+* /ban <player: player> [reason: message]
+* /permban <player: player> [reason: message]
+   * Permanently bans a player.
+* /unban <player: player> 
+* /parson <player: player> 
+* /removeban <player: player> 
+   * Unbans a player.
+* /tempban <player: player> <duration: int> <time: second|minute|hour|day|week|month|year> [reason: message]
+   * Temporarily bans a player.
+* /ipban <player: player> <duration: int> <time: second|minute|hour|day|week|month|year>  [reason: message]
+* /ipban <player: player> forever [reason: message]
+   * Temporarily or permanently bans a player's IP address. This prevents users sharing an IP from joining.
