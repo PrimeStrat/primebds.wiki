@@ -41,7 +41,7 @@
   - Operators are exempt from being targeted by moderation commands as well as globalmute. 
 
 # Future Plans
-  - Allow the server owner to custom ranks, permission nodes, and provide a easy-to-understand template. 
+  - Allow the server owner to customize ranks, permission nodes, and provide a easy-to-understand template. 
   - Allow server owners to modify permissions in-game.
-  - Allow those with the correct permissions to view player permissions.
+  - Allow those with the correct permissions to view other player permissions.
   - Support permission nodes set by other plugins to function if set within the config.
