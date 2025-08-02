@@ -1,5 +1,5 @@
 # Target Selecting
-* Endstone does not support native target selecting, thus this section will go over how PrimeBDS tackles this. Nearly all commands, when available, will support @a @r @s and @p target selectors. Currently, only name, type, x, y, z, and r are supported filters. You cannot use != in the filters yet. Some commands have target selectors disable be default due to use-case. This section will be updated as needed until PrimeBDS supports target selecting fully.
+* Endstone does not support native target selecting, thus this section will go over how PrimeBDS tackles this. Nearly all commands, when available, will support @a @r @s and @p target selectors. Currently, only name, type, x, y, z, and r are supported filters. You cannot use != in the filters yet. Some commands have target selectors disable by default due to use-case. This section will be updated as needed until PrimeBDS supports target selecting fully.
 
 # Scripts & Command Blocks
 * All commands should currently support both command blocks and Script API (it will register as a server ran command in this case).
