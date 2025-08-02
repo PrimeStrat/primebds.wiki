@@ -92,3 +92,44 @@
 * /ipban <player: player> <duration: int> <time: second|minute|hour|day|week|month|year>  [reason: message]
 * /ipban <player: player> forever [reason: message]
    * Temporarily or permanently bans a player's IP address. This prevents users sharing an IP from joining.
+
+## Miscellaneous & QoL Commands
+* /gmc [player: player]
+   * Alias to quickly enter creative mode.
+* /gms [player: player]
+   * Alias to quickly enter survival mode.
+* /gma [player: player]
+   * Alias to quickly enter adventure mode.
+* /gmsp [player: player]
+   * Alias to quickly enter spectator mode.
+* /gmt [player: player]
+   * This command will quickly toggle you between survival and creative mode.
+* /feed [player: player]
+* /eat [player: player]
+   * Restores saturation to full for the target player.
+* /heal [player: player]
+   * Restores health to the target player's max health.
+* /offlinetp <player: player>
+   * Teleports you to the target player's last logoff location.
+* /bottom
+   * Teleports you to the closest air pocket downward.
+* /top
+   * Teleports you to the highest block above you.
+* /plist <filter: ops|default|offline|online|muted|banned|ipbanned|vanished>
+   * A variant to the /list command with the addition of filters. This will list anyone who fits the given category.
+* /fly [player: player] [toggle: bool]
+   * A better variant of /ability mayfly. Utilizing Endstone's flight setter, this will toggle flight on the player. This will completely stop the player from flying if they are already in flight if toggled false.
+* /check <player: player>
+   * This will give a list of useful information about the player. Offline players can be targeted by this command.
+* /nickname <nick: string> [player: player]
+* /nickname remove [player: player]
+   * Allows you to change the target player's nametag or revert it back to the original.
+* /speed <type: walkspeed|flypseed> <value: float> [player: player]
+* /speed reset <type: walkspeed|flypseed> [player: player]
+   * Allows you to change the target player's speed while walking or flying. Currently, walkspeed seems to only change you perspective on Minecraft Bedrock and may be changed in the future. You may also revert the speed to the default.
+* /tip player: player> <text: message>
+   * Allows you to send a tip message to the target player.
+* /popup player: player> <text: message>
+   * Allows you to send a popup message to the target player.
+* /toast player: player> <title: string> <text: message>
+   * Allows you to send a toast to the target player.
