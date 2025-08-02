@@ -1,6 +1,5 @@
 # Current Permissions Layout
 
-PERMISSIONS = {
 - "Default"
        - "primebds.command.spectate"
        - "primebds.command.ping"
