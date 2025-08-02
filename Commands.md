@@ -127,9 +127,9 @@
 * /speed <type: walkspeed|flypseed> <value: float> [player: player]
 * /speed reset <type: walkspeed|flypseed> [player: player]
    * Allows you to change the target player's speed while walking or flying. Currently, walkspeed seems to only change you perspective on Minecraft Bedrock and may be changed in the future. You may also revert the speed to the default.
-* /tip player: player> <text: message>
+* /tip <player: player> <text: message>
    * Allows you to send a tip message to the target player.
-* /popup player: player> <text: message>
+* /popup <player: player> <text: message>
    * Allows you to send a popup message to the target player.
-* /toast player: player> <title: string> <text: message>
+* /toast <player: player> <title: string> <text: message>
    * Allows you to send a toast to the target player.
