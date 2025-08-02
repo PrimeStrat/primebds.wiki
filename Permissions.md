@@ -34,7 +34,7 @@
        - "primebds.command.ban"
        - "primebds.command.unban"
        - "primebds.command.vanish"
-- "Operator": ["*"]
+- "Operator": "*"
 
 # Current System
   - The terminal bypasses rank permissions and will run any command regardless of "exemptions" or rank on any target.
