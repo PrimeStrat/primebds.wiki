@@ -1,43 +1,41 @@
 # Current Permissions Layout
 
 PERMISSIONS = {
-    "Default": [
-        "primebds.command.spectate",
-        "primebds.command.ping",
-        "primebds.command.playtime",
-        "primebds.command.refresh",
-    ],
-    "Helper": [
-        "primebds.command.check",
-        "primebds.command.monitor",
-        "primebds.command.activity",
-        "primebds.command.activitylist",
-        "primebds.command.inspect",
-        "primebds.command.grieflog",
-        "primebds.command.socialspy",
-        "primebds.command.invsee",
-        "primebds.command.enderchest",
-    ],
-    "Mod": [
-        "primebds.command.ipban",
-        "primebds.command.mute",
-        "primebds.command.permban",
-        "primebds.command.punishments",
-        "primebds.command.removeban",
-        "primebds.command.tempban",
-        "primebds.command.tempmute",
-        "primebds.command.unmute",
-        "primebds.command.nickname",
-        "primebds.command.modspy",
-        "primebds.command.offlinetp",
-        "primebds.command.plist",
-        "primebds.command.kick",
-        "primebds.command.ban",
-        "primebds.command.unban",
-        "primebds.command.vanish"
-    ],
-    "Operator": ["*"],
-}
+- "Default"
+       - "primebds.command.spectate"
+       - "primebds.command.ping"
+       - "primebds.command.playtime"
+       - "primebds.command.refresh"
+
+- "Helper"
+       - "primebds.command.check"
+       - "primebds.command.monitor"
+       - "primebds.command.activity"
+       - "primebds.command.activitylist"
+       - "primebds.command.inspect"
+       - "primebds.command.grieflog"
+       - "primebds.command.socialspy"
+       - "primebds.command.invsee"
+       - "primebds.command.enderchest"
+
+- "Mod"
+       - "primebds.command.ipban"
+       - "primebds.command.mute"
+       - "primebds.command.permban"
+       - "primebds.command.punishments"
+       - "primebds.command.removeban"
+       - "primebds.command.tempban"
+       - "primebds.command.tempmute"
+       - "primebds.command.unmute"
+       - "primebds.command.nickname"
+       - "primebds.command.modspy"
+       - "primebds.command.offlinetp"
+       - "primebds.command.plist"
+       - "primebds.command.kick"
+       - "primebds.command.ban"
+       - "primebds.command.unban"
+       - "primebds.command.vanish"
+- "Operator": ["*"]
 
 # Current System
   - The terminal bypasses rank permissions and will run any command regardless of "exemptions" or rank on any target.
