@@ -73,7 +73,7 @@
 * /socialspy [toggle: bool]
    * Enables you to view private messages sent by other players.
 * /vanish
-   * Hides your presence within the server. This command is currently in beta and does not remove users from the playerlist or prevent interactions with items or projectiles. However, you are immune from damage while vanished.
+   * Hides your presence within the server. This command is currently in beta and does not remove users from the playerlist or prevent sounds from being heard from the player. However, you are immune to damage, cannot pickup items, and you are essentially invisible to other players.
 * /mute <player: player> [reason: message]
    * Permanently mutes a player.
 * /unmute <player: player> 
