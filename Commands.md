@@ -52,7 +52,7 @@
 * /world create <name: string>
 * /world list
 * /world send <name: string> <player: player>
-* /world comd <name: string> <command: string>
+* /world cmd <name: string> <command: string>
    * Manages the multiworld module of the plugin. You are able to create sub-worlds, delete sub-worlds, list all available worlds, send commands from the main world to sub-worlds, and transfer to any available world. You must use /world cmd to send commands from the terminal or in-game to another world. All worlds are managed within the modules section of the config. This command and the module is disabled by default.
 * /primebds <subaction: configuration_path> 
    * The configuration path auto-fills and allows you to input values, strings, booleans, or any value into the config in-game. Configuration options can be edited in it's entirety in-game. However, you cannot add new configuration options in-game and will have to do so manually. This would be the case for things like modifying combat logic as well as multiworld.
