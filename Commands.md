@@ -68,6 +68,8 @@
    * Allows you to view another player's inventory.
 * /punishments <player: player> [page: int]
    * Allows you to view a player's punishment history.
+* /alts <player: player>
+   * Lists all valid alt accounts using the target's IP and device ID.
 * /modspy [toggle: bool]
    * Toggles global moderation logs. This is enabled by default for "mod" rank and higher.
 * /socialspy [toggle: bool]
@@ -119,8 +121,8 @@
    * A variant to the /list command with the addition of filters. This will list anyone who fits the given category.
 * /fly [player: player] [toggle: bool]
    * A better variant of /ability mayfly. Utilizing Endstone's flight setter, this will toggle flight on the player. This will completely stop the player from flying if they are already in flight if toggled false.
-* /check <player: player>
-   * This will give a list of useful information about the player. Offline players can be targeted by this command.
+* /check <player: player> [filter: info]
+   * This will give a list of useful information about the player. Offline players can be targeted by this command. Filters will specify the type of info returned.
 * /nickname <nick: string> [player: player]
 * /nickname remove [player: player]
    * Allows you to change the target player's nametag or revert it back to the original.
