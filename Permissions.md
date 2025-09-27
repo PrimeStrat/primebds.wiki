@@ -1,4 +1,4 @@
-# Permissions System (LuckPerms Parody)
+# Permissions System
 
 This project includes a lightweight permissions system inspired by **LuckPerms**, designed as a parody but still highly usable.  
 It allows you to define custom ranks, inheritance, weights, prefixes/suffixes, and permission nodes for **any plugin** that registers permissions.
