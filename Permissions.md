@@ -1,47 +1,69 @@
-# Current Permissions Layout
+# Permissions System (LuckPerms Parody)
 
-- "Default"
-       - "primebds.command.spectate"
-       - "primebds.command.ping"
-       - "primebds.command.playtime"
-       - "primebds.command.refresh"
+This project includes a lightweight permissions system inspired by **LuckPerms**, designed as a parody but still highly usable.  
+It allows you to define custom ranks, inheritance, weights, prefixes/suffixes, and permission nodes for **any plugin** that registers permissions.
 
-- "Helper"
-       - "primebds.command.check"
-       - "primebds.command.monitor"
-       - "primebds.command.activity"
-       - "primebds.command.activitylist"
-       - "primebds.command.inspect"
-       - "primebds.command.grieflog"
-       - "primebds.command.socialspy"
-       - "primebds.command.invsee"
-       - "primebds.command.enderchest"
+---
 
-- "Mod"
-       - "primebds.command.ipban"
-       - "primebds.command.mute"
-       - "primebds.command.permban"
-       - "primebds.command.punishments"
-       - "primebds.command.removeban"
-       - "primebds.command.tempban"
-       - "primebds.command.tempmute"
-       - "primebds.command.unmute"
-       - "primebds.command.nickname"
-       - "primebds.command.modspy"
-       - "primebds.command.offlinetp"
-       - "primebds.command.plist"
-       - "primebds.command.kick"
-       - "primebds.command.ban"
-       - "primebds.command.unban"
-       - "primebds.command.vanish"
-- "Operator": "*"
+## Features
 
-# Current System
-  - The terminal bypasses rank permissions and will run any command regardless of "exemptions" or rank on any target.
-  - Operators are exempt from being targeted by moderation commands as well as globalmute. 
+- **Custom Ranks**  
+  Define any number of ranks (e.g., `Default`, `Moderator`, `VIP`, `Operator`).
+  
+- **Permission Nodes**  
+  Supports permission nodes from:
+  - Built-in modules (`endstone.command.ban`, `primebds.exempt.mute`)
+  - Vanilla Minecraft commands (`minecraft.command.teleport`)
+  - Any Endstone plugin (any properly registered permission node)
 
-# Future Plans
-  - Allow the server owner to customize ranks, permission nodes, and provide a easy-to-understand template. 
-  - Allow server owners to modify permissions in-game.
-  - Allow those with the correct permissions to view other player permissions.
-  - Support permission nodes set by other plugins to function if set within the config.
+- **Inheritance**  
+  Ranks can inherit from others, making it easy to build hierarchies.  
+  Example: `Operator` inherits `Default`.
+
+- **Weight System**  
+  Each rank has a numeric `weight`. Higher weights override lower ones when conflicts occur.  
+  Useful for defining primary rank when players have multiple.
+
+- **Prefix & Suffix Support**  
+  Add chat formatting, tags, or rank displays through `prefix` and `suffix`.
+
+- **Performance**  
+  - Optimized for fast lookups.  
+  - Uses in-memory maps for permission resolution.  
+  - Utilizes a single attachment to act as an override, resulting in very fast reloads.
+
+---
+
+## Default Configuration Example
+
+```json
+{
+    "Default": {
+        "permissions": {
+            "endstone.broadcast": true,
+            "endstone.broadcast.user": true,
+            "endstone.command.version": true,
+            "endstone.command.plugins": true,
+            "primebds.command.ping": true,
+            "primebds.command.reply": true,
+            "minecraft.command.list": true,
+            "minecraft.command.tell": true,
+            "minecraft.command.me": true
+        },
+        "inherits": [],
+        "weight": 0
+    },
+    "Operator": {
+        "permissions": {
+            "*": true
+        },
+        "inherits": ["Default"],
+        "weight": 100,
+        "prefix": "§8[§cAdmin§8] §c",
+        "suffix": "§r"
+    }
+}
+
+---
+# Planned Features
+- Web UI
