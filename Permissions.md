@@ -62,8 +62,4 @@ It allows you to define custom ranks, inheritance, weights, prefixes/suffixes, a
         "prefix": "§8[§cAdmin§8] §c",
         "suffix": "§r"
     }
-}```
-
----
-# Planned Features
-- Web UI
+}
