@@ -4,6 +4,9 @@ This page documents the available modules and their options.
 
 ---
 
+## Commands
+- All commands can be toggled on or off. If toggled off, the command will be completely removed after reload.
+
 ## discord_logging
 Handles Discord webhook logging with different channels for events.
 
