@@ -7,168 +7,215 @@
 # Command Overrides
 * PrimeBDS takes the liberty of including permissions from vanilla Minecraft and Endstone to fill more like an overall improvement while not taking away existing functionality. For example, /op will still function as normal but will also apply the necessary changes as if ran through the /setrank command. This applies to Endstone's /ban and /unban as well as Minecraft's /kick command for the default "mod" rank.
 
-# Command Descriptions
+# Command Reference
+
 ## Gamemode
-* /gmc [player: player]
-   * Alias to quickly enter creative mode.
-* /gms [player: player]
-   * Alias to quickly enter survival mode.
-* /gma [player: player]
-   * Alias to quickly enter adventure mode.
-* /gmsp [player: player]
-   * Alias to quickly enter spectator mode.
-* /gmt [player: player]
-   * This command will quickly toggle you between survival and creative mode.
+* **/gma [player: player]**  
+  * Quickly enter adventure mode.
+* **/gmc [player: player]**  
+  * Quickly enter creative mode.
+* **/gms [player: player]**  
+  * Quickly enter survival mode.
+* **/gmsp [player: player]**  
+  * Quickly enter spectator mode.
+* **/gmt [player: player]**  
+  * Toggles between survival and creative mode.
+
+---
 
 ## Inventory
-* /enderchest <player: player>
-   * Allows you to view another player's ender chest.
-* /invsee <player: player>
-   * Allows you to view another player's inventory.
+* **/enderchest <player: player>**  
+  * View another player’s ender chest.
+* **/invsee <player: player>**  
+  * View another player’s inventory.
+
+---
 
 ## Item
-* /enchantforce
-* /giveforce
-* /iteminfo
-* /itemlore
-* /itemname
-* /itemtag
-* /more
-* /repair
+* **/enchantforce**  
+  * Forcefully apply enchantments to an item.
+* **/giveforce**  
+  * Forcefully give items to a player, bypassing restrictions.
+* **/iteminfo**  
+  * View detailed information about the item in hand.
+* **/itemlore**  
+  * Add or edit lore on an item.
+* **/itemname**  
+  * Rename the item in hand.
+* **/itemtag**  
+  * Add, edit, or view tags on an item.
+* **/more**  
+  * Duplicate the item stack in hand to a full stack.
+* **/repair**  
+  * Fully repair the item in hand.
+
+---
 
 ## Java Parody
-* /spectate [player: player]
-   * Depending on the config, allows what is classified as a "spectating" player to wrap to those who are not "spectating" players. This can range from being tag specific or depending on the actual gamemode. Without an argument, will open a player list.
-* /bossbar <player: player> <color: color> <percent: float> <title: message>
-* /bossbar <player: player> clear
-   * A simple bossbar command that'll display a bossbar to the target. You can customize the color, percentage, and title. To remove a boss bar, instead of a color you can type "clear".
-* /alist <subaction: profiles|list|check>
-* /alist <subaction: add|remove> <player: string> [ignore_max_player_limit: bool]
-* /alist <subaction: create|delete|use> <name: string>
-   * An improved variant of the allowlist command. Similar to the whitelist/allowlist command, you are able to add or remove players with the added option to ignore the max player limit on the server. You can create "profiles" which are multiple variants of allowlists and switch between them with the "use" argument. You can create or delete profiles, use "list" to list all players on that profile, use "profiles" to view all available profiles, and "check" how many users are listed on the given profile.
+* **/alist <subaction: profiles|list|check>**  
+* **/alist <subaction: add|remove> <player: string> [ignore_max_player_limit: bool]**  
+* **/alist <subaction: create|delete|use> <name: string>**  
+  * Enhanced allowlist command. Supports multiple profiles, adding/removing players, ignoring player limits, and checking usage.
+* **/bossbar <player: player> <color: color> <percent: float> <title: message>**  
+* **/bossbar <player: player> clear**  
+  * Display a custom bossbar to a player, or clear an active bossbar.
+* **/spectate [player: player]**  
+  * Spectate another player. Behavior depends on config (tags, gamemode, etc.). Without arguments, opens a player list.
+
+---
 
 ## Message
-* /reply
-   * Replies to the last message sent to the user
-* /msgtoggle
-* /staffchat
-* /voice
-* /note
-* /broadcast
-* /socialspy [toggle: bool]
-   * Enables you to view private messages sent by other players.
-* /tip <player: player> <text: message>
-   * Allows you to send a tip message to the target player.
-* /popup <player: player> <text: message>
-   * Allows you to send a popup message to the target player.
-* /toast <player: player> <title: string> <text: message>
-   * Allows you to send a toast to the target player.
+* **/broadcast <text: message>**  
+  * Broadcast a message to the entire server.
+* **/msgtoggle**  
+  * Toggle private messaging on or off.
+* **/note <text: message>**  
+  * Create or send a personal note.
+* **/popup <player: player> <text: message>**  
+  * Send a popup message to a player.
+* **/reply**  
+  * Reply to the last private message received.
+* **/socialspy [toggle: bool]**  
+  * View private messages sent by other players.
+* **/staffchat <text: message>**  
+  * Send a message to staff chat.
+* **/tip <player: player> <text: message>**  
+  * Send a tip-style message to a player.
+* **/toast <player: player> <title: string> <text: message>**  
+  * Send a toast notification to a player.
+* **/voice <text: message>**  
+  * Send a voice-styled message.
+
+---
 
 ## Moderation
-* /clearchat
-   * Adds 100 new lines to the chat to remove immediate messages
-* /globalmute
-   * Players without the permission "primebds.globalmute.exempt" are unable to speak. Operators currently have this permission.
-* /punishments <player: player> [page: int]
-   * Allows you to view a player's punishment history.
-* /alts <player: player>
-   * Lists all valid alt accounts using the target's IP and device ID.
-* /altspy
-* /modspy [toggle: bool]
-   * Toggles global moderation logs. This is enabled by default for "mod" rank and higher.
-* /vanish
-   * Hides your presence within the server. This command is currently in beta. As such, the only limitation is that this command does not remove vanished players from the playerlist.
-* /mute <player: player> [reason: message]
-   * Permanently mutes a player.
-* /unmute <player: player> 
-   * Unmutes a player.
-* /tempmute <player: player> <duration: int> <time: second|minute|hour|day|week|month|year> [reason: message]
-   * Temporarily mutes a player. This cancels private messages as well as global chat.
-* /ban <player: player> [reason: message]
-* /permban <player: player> [reason: message]
-   * Permanently bans a player.
-* /unban <player: player> 
-* /parson <player: player> 
-* /removeban <player: player> 
-   * Unbans a player.
-* /tempban <player: player> <duration: int> <time: second|minute|hour|day|week|month|year> [reason: message]
-   * Temporarily bans a player.
-* /ipban <player: player> <duration: int> <time: second|minute|hour|day|week|month|year>  [reason: message]
-* /ipban <player: player> forever [reason: message]
-   * Temporarily or permanently bans a player's IP address. This prevents users sharing an IP from joining.
-* /ipmute
-* /nameban
-* /unnameban
-* /warn
-* /unwarn
-* /warnings
-* /jail
-* /jails
-* /unjail
+* **/altspy**  
+  * Toggle viewing alternate account logins.
+* **/alts <player: player>**  
+  * List alternate accounts by IP and device ID.
+* **/ban <player: player> [reason: message]**  
+  * Ban a player with optional reason.
+* **/clearchat**  
+  * Clear chat by sending 100 blank lines.
+* **/globalmute**  
+  * Mute all players without the exemption permission.
+* **/ipban <player: player> <duration: int> <time: unit> [reason: message]**  
+* **/ipban <player: player> forever [reason: message]**  
+  * Temporarily or permanently ban a player’s IP.
+* **/ipmute <player: player>**  
+  * Mute all players sharing the same IP.
+* **/jail <player: player> <jail: string> <duration: int> <time: unit> [reason: message]**  
+* **/jail <player: player> <jail: string> forever [reason: message]**  
+  * Place a player in jail.
+* **/jails**  
+  * List all configured jails.
+* **/modspy [toggle: bool]**  
+  * Toggle global moderation logs. Enabled by default for mods+.
+* **/mute <player: player> [reason: message]**  
+  * Permanently mute a player.
+* **/nameban <name: string>**  
+  * Ban a specific username.
+* **/parson <player: player>**  
+  * Grant parole or remove punishment restrictions.
+* **/permban <player: player> [reason: message]**  
+  * Permanently ban a player.
+* **/punishments <player: player> [page: int]**  
+  * View a player’s punishment history.
+* **/removeban <player: player>**  
+  * Unban a player.
+* **/tempmute <player: player> <duration: int> <time: unit> [reason: message]**  
+  * Temporarily mute a player.
+* **/tempban <player: player> <duration: int> <time: unit> [reason: message]**  
+  * Temporarily ban a player.
+* **/unban <player: player>**  
+  * Remove a ban from a player.
+* **/unmute <player: player>**  
+  * Unmute a player.
+* **/unnameban <name: string>**  
+  * Remove a username ban.
+* **/unjail <player: player>**  
+  * Release a player from jail.
+* **/unwarn <player: player>**  
+  * Remove a warning from a player.
+* **/vanish**  
+  * Hide your presence on the server (beta feature).
+* **/warn <player: player> [reason: message]**  
+  * Issue a warning to a player.
+* **/warnings <player: player>**  
+  * View warnings a player has received.
+
+---
 
 ## Movement
-* /offlinetp <player: player>
-   * Teleports you to the target player's last logoff location.
-* /bottom
-   * Teleports you to the closest air pocket downward.
-* /top
-   * Teleports you to the highest block above you.
-* /fly [player: player] [toggle: bool]
-   * A better variant of /ability mayfly. Utilizing Endstone's flight setter, this will toggle flight on the player. This will completely stop the player from flying if they are already in flight if toggled false.
-* /speed <type: walkspeed|flypseed> <value: float> [player: player]
-* /speed <value: float> 
-* /speed reset <type: walkspeed|flypseed> [player: player]
-   * Allows you to change the target player's speed while walking or flying. Currently, walkspeed seems to only change you perspective on Minecraft Bedrock and may be changed in the future. You may also revert the speed to the default.
+* **/bottom**  
+  * Teleport to the nearest safe air pocket downward.
+* **/fly [player: player] [toggle: bool]**  
+  * Toggle flight for a player. Stops active flight if disabled.
+* **/offlinetp <player: player>**  
+  * Teleport to a player’s last logout location.
+* **/speed <type: walkspeed|flyspeed> <value: float> [player: player]**  
+* **/speed <value: float>**  
+* **/speed reset <type: walkspeed|flyspeed> [player: player]**  
+  * Adjust or reset walking/flying speed.
+* **/top**  
+  * Teleport to the highest block above you.
 
-# Server / Global
-* /rank
-* /permissions
-* /permissionslist
-* /monitor
-* /levelscores <subaction: save|load|list|delete> [name: string]
-   * This will save a json file representation of the entire server's scoreboard system and allow you to load it onto any world. This can be used to backup scoreboards or to transfer the scoreboards between levels.
-* /monitor <subaction: on|off> [time_in_seconds: int]
-   * Live updates, defaulting to 1 second or higher, of the servers performance. You can view the TPS, average MSPT, tick usage, loaded chunks, entity count, and many other useful variables to diagnose potential performance issues. From personal testing, the numbers will range from green, then yellow, then red to highlight severity for MSPT and TPS. Loaded chunks displays overworld chunks as green, nether chunks as red, and end chunks as gray.
-* /reloadscripts
-   * This command will reload all addon-based scripts and skip Endstone plugins. This command has a useful alias (/rs or /rscripts).
-* /send <player: player> <ip: string> <port: int>
-   * An improved variant of the transfer command. Unlike /transfer, this command is available to operators, able to utilize target selectors, and avoid invalid ip and port inputs. 
-* /filterlist <filter: ops|default|offline|online|muted|banned|ipbanned|vanished>
-   * A variant to the /list command with the addition of filters. This will list anyone who fits the given category.
-* /updatepacks resource <subaction: version|uuid>
-* /updatepacks behavior
-   * Through Mojang's official npm library, you are able to update behavior packs in-game. In addition, you can update the version number or UUID of all resource packs. This will force any players that join the server after restart to redownload packs. UUIDs generated from this command is always randomly generated and should not cause conflicts. 
-* /viewscriptprofiles
-   * In-game, you are able to view the CPU PROFILES generated when testing script performance using /script or similar debuggers.
-* /world delete <name: string> [delete_files: bool]
-* /world create <name: string>
-* /world list
-* /world send <name: string> <player: player>
-* /world cmd <name: string> <command: string>
-   * Manages the multiworld module of the plugin. You are able to create sub-worlds, delete sub-worlds, list all available worlds, send commands from the main world to sub-worlds, and transfer to any available world. You must use /world cmd to send commands from the terminal or in-game to another world. All worlds are managed within the modules section of the config. This command and the module is disabled by default.
-* /primebds [subaction: info|config|command]
-   * Provides information about the plugin, allows you to edit the configuration in-game, and fire commands from a menu rather than from the chat window.
+---
+
+## Server / Global
+* **/entityinfo [subaction: list]**  
+  * Get info about the entity you’re looking at, or list entities by type.
+* **/filterlist <filter: ops|default|offline|online|muted|banned|ipbanned|vanished>**  
+  * List players filtered by category.
+* **/levelscores <subaction: save|load|list|delete> [name: string]**  
+  * Save/load/delete scoreboard snapshots as JSON files.
+* **/monitor <subaction: on|off> [time_in_seconds: int]**  
+  * Live server performance updates (TPS, MSPT, chunks, entities).
+* **/permissions**  
+  * View or manage permissions.
+* **/permissionslist**  
+  * List all available permissions.
+* **/primebds [subaction: info|config|command]**  
+  * Access plugin info, config editor, or command menu.
+* **/rank <player: player>**  
+  * Manage or view player rank.
+* **/reloadscripts**  
+  * Reload addon scripts (alias: /rs, /rscripts).
+* **/send <player: player> <ip: string> <port: int>**  
+  * Transfer a player to another server.
+* **/updatepacks behavior**  
+  * Update behavior packs in-game.
+* **/updatepacks resource <subaction: version|uuid>**  
+  * Update resource pack version/UUIDs for clients.
+* **/viewscriptprofiles**  
+  * View script CPU performance profiles.
+* **/world create <name: string>**  
+* **/world delete <name: string> [delete_files: bool]**  
+* **/world list**  
+* **/world send <name: string> <player: player>**  
+* **/world cmd <name: string> <command: string>**  
+  * Manage multiple worlds: create, delete, list, send players, or run commands.
+
+---
 
 ## Misc
-* /playtime [leaderboard: bool]
-   * Displays the users playtime or optionally the top 10 highest playtimes on the leaderboard.
-* /ping [player: player]
-   * Returns the ping of the target
-* /activity <player: player> [page: int]
-   * Returns a list of play sessions, outlining how long a player was online during each session they logged in and then logged off. The activity sessions list is paginated and can be viewed by inputting different page arguments. 
-* /activitylist [page: int] [filter: highest|lowest|recent]
-   * Returns a list of total playtime from every user. You can filter based on recent activity, lowest playtime, and highest playtime. Similar to activity the data is paginated.
-* /feed [player: player]
-* /eat [player: player]
-   * Restores saturation to full for the target player.
-* /heal [player: player]
-   * Restores health to the target player's max health.
-* /check <player: player> [filter: info]
-   * This will give a list of useful information about the player. Offline players can be targeted by this command. Filters will specify the type of info returned.
-* /nickname <nick: string> [player: player]
-* /nickname remove [player: player]
-   * Allows you to change the target player's nametag or revert it back to the original.
-* /entityinfo [subaction: list] 
-   * The entity being looked at will return information about said entity. You can optionally list all loaded entities by type ID.
-* /check [subaction: info|mod|jail|network|world]
-   * Returns important information about the specified target. A parody of essentials commands such as "/modinfo" but combined into a single convenient command.
+* **/activity <player: player> [page: int]**  
+  * Show a player’s activity log of sessions online.
+* **/activitylist [page: int] [filter: highest|lowest|recent]**  
+  * Show a leaderboard of player activity.
+* **/check <player: player> [filter: info]**  
+  * Return player information (similar to Essentials /modinfo).
+* **/eat [player: player]**  
+  * Restore a player’s food saturation.
+* **/feed [player: player]**  
+  * Refill a player’s hunger.
+* **/heal [player: player]**  
+  * Fully heal a player.
+* **/nickname <nick: string> [player: player]**  
+* **/nickname remove [player: player]**  
+  * Set or remove a nickname for a player.
+* **/ping [player: player]**  
+  * Show the ping of a player.
+* **/playtime [leaderboard: bool]**  
+  * Show playtime or leaderboard of top playtimes.
+
