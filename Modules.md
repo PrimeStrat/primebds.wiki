@@ -26,12 +26,12 @@ Handles Discord webhook logging with different channels for events.
 ---
 
 ## spectator_check
-Restricts spectator mode usage.
+Restricts /spectate usage. This command is used to allow spectator mode players to warp to non-spectating players.
 
-- `check_gamemode`: If `true`, prevents players from entering spectator mode.
-- `check_tags`: If `true`, checks tags before allowing spectator mode.
-- `allow_tags`: List of tags that allow spectator mode.
-- `ignore_tags`: List of tags that bypass checks.
+- `check_gamemode`: If `true`, /spectate will check that the player is in spectator mode.
+- `check_tags`: If `true`, checks tags before allowing /spectate to be used.
+- `allow_tags`: List of tags that allow the use of /spectate.
+- `ignore_tags`: List of tags that will make the target player unable to be targeted with /spectate.
 
 ---
 
@@ -39,16 +39,16 @@ Restricts spectator mode usage.
 Prevents `/me` crasher exploits.
 
 - `enabled`: If `true`, activates the patch.
-- `ban`: If `true`, bans offenders instead of just blocking.
+- `ban`: If `true`, bans offenders instead of just kicking.
 
 ---
 
 ## join_leave_messages
 Customizes messages for player connections.
 
-- `send_on_nick`: If `true`, sends join/leave messages when nickname changes.
-- `send_on_vanish`: If `true`, sends join/leave when vanish state changes.
-- `send_on_connection`: If `true`, sends join/leave on connection events.
+- `send_on_nick`: If `true`, sends fake join/leave messages when nickname changes.
+- `send_on_vanish`: If `true`, sends fake join/leave when vanish state changes.
+- `send_on_connection`: If `true`, sends custom join/leave messages on connection events.
 - `join_message`: Message format for join (`§e{player} joined the game`).
 - `leave_message`: Message format for leave (`§e{player} left the game`).
 - `shutdown`: Message broadcasted on server shutdown.
@@ -119,12 +119,12 @@ Controls global broadcast messages.
 ---
 
 ## permissions_manager
-Controls which permissions systems are enabled.
+Controls which permissions systems are enabled. If disabled, it will default to that specific plugin's / systems default.
 
-- `primebds`: Enable PrimeBDS permissions.
-- `endstone`: Enable Endstone permissions.
-- `minecraft`: Enable Vanilla Minecraft permissions.
-- `*`: Enable wildcard permissions.
+- `primebds`: Control PrimeBDS permissions.
+- `endstone`: Control Endstone permissions.
+- `minecraft`: Control Vanilla Minecraft permissions.
+- `*`: Control all Endstone plugins.
 
 ---
 
