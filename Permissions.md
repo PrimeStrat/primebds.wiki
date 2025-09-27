@@ -32,6 +32,8 @@ It allows you to define custom ranks, inheritance, weights, prefixes/suffixes, a
   - Uses in-memory maps for permission resolution.  
   - Utilizes a single attachment to act as an override, resulting in very fast reloads.
 
+- Utilize the "permissions.json" file under plugins/primebds_data to modify the data.
+
 ## Differences
 - This inherits **Minecraft Bedrock's** permissions system. This means that the "default" and "operator" rank are always accounted for and cannot be removed. However, they are fully customizable. The "*" permission when used with PrimeBDS, will auto-inherit all permission nodes from all plugins. Like other essentials plugins, use this with caution.
 
