@@ -5,7 +5,7 @@
 * All commands should currently support both command blocks and Script API (it will register as a server ran command in this case).
 
 # Command Overrides
-* PrimeBDS takes the liberty of including permissions from vanilla Minecraft and Endstone to fill more like an overall improvement while not taking away existing functionality. For example, /op will still function as normal but will also apply the necessary changes as if ran through the /setrank command. This applies to Endstone's /ban and /unban as well as Minecraft's /kick command for the default "mod" rank.
+* PrimeBDS takes the liberty of including permissions from vanilla Minecraft and Endstone to fill more like an overall improvement while not taking away existing functionality. For example, /op will still function as normal but will also apply the necessary changes as if ran through the /rank command. This applies to Endstone's /ban and /unban as well as Minecraft's /kick command for the default "mod" rank.
 
 # Command Reference
 
