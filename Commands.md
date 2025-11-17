@@ -159,17 +159,86 @@
   * Adjust or reset walking/flying speed.
 * **/top**  
   * Teleport to the highest block above you.
+* **/home**
+  * Teleport to your default home.
+* **/home (max) [home_max: home_max]**
+  * View your maximum allowed homes.
+* **/home (set) [home_set: home_set] [name: str]**
+  * Set a home at your location.
+  * Optional: give the home a name.
+* **/home (list) [home_list: home_list]**
+  * List all of your homes.
+* **/home (warp) [home_warp: home_warp] <name: str>**
+  * Warp to a specific home by name.
+* **/home (delete) [home_del: home_del] <name: str>**
+  * Delete a home by name.
+* **/homeother <player: player>**
+  * Teleport to another player's default home.
+* **/homeother <player> (list) [home_list_other: home_list_other]**
+  * List another player's homes.
+* **/homeother <player> (warp) [home_warp_other: home_warp_other] [name: str]**
+  * Warp to one of the player's homes.
+  * Optional: specify the home name.
+* **/homeother <player> (set) [home_set_other: home_set_other] [name: str]**
+  * Set a home for another player.
+* **/homeother <player> (delete) [home_del_other: home_del_other] [name: str]**
+  * Delete a home for another player.
+* **/homeother <player> (max) [home_max_other: home_max_other]**
+  * View the player’s maximum home limit.
+* **/back**
+  * Teleport to your last saved location.
+* **/setback [delay: int] [cooldown: int]**
+  * Set the global delay and cooldown for /back.
+* **/sethomes <delay: int> <cooldown: int> <cost: int>**
+  * Set global home settings: delay, cooldown, and cost.
+* **/setspawn [delay: int] [cooldown: int] [cost: int]**
+  * Set the global spawn and its delay/cooldown/cost settings.
+* **/spawn**
+  * Teleport to the global spawn point.
+* **/warp**
+  * Open the warp selector or UI.
+* **/warp [name: message]**
+  * Warp directly to a warp by name.
+* **/warp (list) [warp_list: warp_list]**
+  * List available warps.
+* **/warps**
+  * Open the warp management UI.
+* **/warps (list) [warps_list: warps_list]**
+  * List all server warps.
+* **/warps (create) [warp_create: warp_create] <name: string> [displayname: string] [category: string] [description: string] [delay: int] [cooldown: int] [cost: int]**
+  * Create a warp with optional metadata.
+* **/warps (delete) [warp_delete: warp_delete] <name: message>**
+  * Delete a warp.
+* **/warps (addalias) [warp_alias_add: warp_alias_add] <name: string> <alias: message>**
+  * Add an alias to a warp.
+* **/warps (removealias) [warp_alias_remove: warp_alias_remove] <name: string> <alias: message>**
+  * Remove a warp alias.
+* **/warps (setcost) [warp_setcost: warp_setcost] <name: str> <cost: float>**
+  * Set a warp's cost.
+* **/warps (setdescription) [warp_setdescription: warp_setdescription] <name: str> <description: message>**
+  * Set the warp’s description.
+* **/warps (setcategory) [warp_setcategory: warp_setcategory] <name: str> <category: message>**
+  * Set the warp category.
+* **/warps (setdisplayname) [warp_setdisplayname: warp_setdisplayname] <name: str> <displayname: message>**
+  * Set the warp’s display name.
+* **/warps (setdelay) [warp_setdelay: warp_setdelay] <name: str> <delay: float>**
+  * Set warp delay.
+* **/warps (setcooldown) [warp_setcooldown: warp_setcooldown] <name: str> <cooldown: float>**
+  * Set warp cooldown.
+
 
 ---
 
 ## Server / Global
+* **/worldtoggles**  
+  * Allows access to "gamerules" not available in the base game
 * **/entityinfo [subaction: list]**  
   * Get info about the entity you’re looking at, or list entities by type.
 * **/filterlist <filter: ops|default|offline|online|muted|banned|ipbanned|vanished>**  
   * List players filtered by category.
 * **/levelscores <subaction: save|load|list|delete> [name: string]**  
   * Save/load/delete scoreboard snapshots as JSON files.
-* **/monitor <subaction: on|off> [time_in_seconds: int]**  
+* **/monitor <subaction: server|packets|disable>**  
   * Live server performance updates (TPS, MSPT, chunks, entities).
 * **/permissions**  
   * View or manage permissions.
@@ -177,8 +246,22 @@
   * List all available permissions.
 * **/primebds [subaction: info|config|command]**  
   * Access plugin info, config editor, or command menu.
-* **/rank <player: player>**  
-  * Manage or view player rank.
+* **/rank (set) <rank_set: rank_set> <player: player> <rank: string>**
+  * Set a player’s internal rank.
+* **/rank (prefix|suffix) <rank_meta: rank_meta> <rank: string> <meta: message>**
+  * Set the prefix or suffix metadata for a rank.
+* **/rank (perm) <rank_perm: rank_perm> (add|remove) <perm_action: perm_action> <rank: string> <perm: string> [state: bool]**
+  * Add or remove permissions from a rank.
+  * Optional `state` forces allow/deny.
+* **/rank (weight) <rank_weight: rank_weight> <rank: string> <weight: int>**
+  * Set the weight / priority of a rank.
+* **/rank (inherit) <rank_inherit: rank_inherit> <rank_child: string> <rank_parent: string>**
+  * Make one rank inherit another’s permissions.
+* **/rank (create|delete|list|info) <rank_action: rank_action> [rank: message]**
+  * Create a rank.
+  * Delete a rank.
+  * List all ranks.
+  * Show detailed info about a rank.
 * **/reloadscripts**  
   * Reload addon scripts (alias: /rs, /rscripts).
 * **/send <player: player> <ip: string> <port: int>**  
