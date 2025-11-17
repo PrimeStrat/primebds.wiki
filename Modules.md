@@ -7,10 +7,27 @@ This page documents the available modules and their options.
 ## Commands
 - All commands can be toggled on or off. If toggled off, the command will be completely removed after reload.
 
+## afk
+- `broadcast_afk_status`: If true, will broadcast /afk to all players
+- `constantly_check_afk_status`: If true, it'll use the idle timer to determine if you are afk as well as /afk
+- `idle_threshold`: The time in seconds it takes for a player to be marked as AFK
+
+## back
+- `Unnatural Teleports`: If true, saves unnatural teleports for /back
+- `On Death`: If true, saves the death location for /back
+
+## Message of the Day
+- `messsage`: The output of /motd
+- `Send on Join`: Sends the message of the day on player login
+
+## discord
+- `message`: The output of /discord
+
 ## discord_logging
 Handles Discord webhook logging with different channels for events.
 
 - **embed**
+  - `enable`: Disables embeds, faulting back to normal messages
   - `color`: Hex/decimal color code for embed sidebar (default: `781919`).
   - `title`: Title text for embeds (default: `"Logger"`).
 
@@ -134,6 +151,7 @@ Controls which permissions systems are enabled. If disabled, it will default to 
 ## server_messages
 Enhances chat and message formatting.
 
+- `skin_change_messages`: Enable or disable skin change broadcasts
 - `enhanced_whispers`: Enable improved whisper system.
 - `enhanced_chat`: Enable improved chat formatting.
 - `rank_meta_data`: Show rank metadata in chat.
@@ -148,3 +166,5 @@ Enhances chat and message formatting.
 Helps reduce lag from certain actions.
 
 - `mute_laggy_sounds`: If `true`, disables heavy/laggy sounds.
+- `mute_laggy_block_events`: If `true`, disables redundant location updates when inside containers
+- `mute_laggy_movement_updates`: If `true`, disables redundant location updates to players 50 blocks or more away
