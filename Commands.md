@@ -85,6 +85,23 @@
   * Send a toast notification to a player.
 * **/voice <text: message>**  
   * Send a voice-styled message.
+* **/discord**
+  * View the server's Discord link.
+* **/motd**
+  * View the server's message of the day.
+* **/rules**
+  * View the server's rules.
+* **/setrules (add) <add_rule: add_rule> <text: message>**
+  * Add a new rule to the rule list.
+* **/setrules (edit) <edit_rule: edit_rule> <index: int> <text: message>**
+  * Edit an existing rule at a given index.
+* **/setrules (delete) <delete_rule: delete_rule> <index: int>**
+  * Remove a rule at the provided index.
+* **/setrules (insert) <insert_rule: insert_rule> <index: int> <text: message>**
+  * Insert a new rule at a specific index.
+* **/setrules (list) <list_rules: list_rules>**
+  * List all rules.
+
 
 ---
 
