@@ -155,6 +155,7 @@ Enhances chat and message formatting.
 - `enhanced_whispers`: Enable improved whisper system.
 - `enhanced_chat`: Enable improved chat formatting.
 - `rank_meta_data`: Show rank metadata in chat.
+- `chat_cooldown`: In seconds, how long will a player have to wait before typing again.
 - `chat_prefix`: Prefix applied to chat messages (`§r:`).
 - `whisper_prefix`: Prefix for whispers (`§8[§bWhisper§8]§r`).
 - `social_spy_prefix`: Prefix for social spy (`§8[§bSocial Spy§8]§r`).
