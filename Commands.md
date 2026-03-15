@@ -121,11 +121,6 @@
   * Temporarily or permanently ban a player’s IP.
 * **/ipmute <player: player>**  
   * Mute all players sharing the same IP.
-* **/jail <player: player> <jail: string> <duration: int> <time: unit> [reason: message]**  
-* **/jail <player: player> <jail: string> forever [reason: message]**  
-  * Place a player in jail.
-* **/jails**  
-  * List all configured jails.
 * **/modspy [toggle: bool]**  
   * Toggle global moderation logs. Enabled by default for mods+.
 * **/mute <player: player> [reason: message]**  
@@ -150,12 +145,8 @@
   * Unmute a player.
 * **/unnameban <name: string>**  
   * Remove a username ban.
-* **/unjail <player: player>**  
-  * Release a player from jail.
 * **/unwarn <player: player>**  
   * Remove a warning from a player.
-* **/vanish**  
-  * Hide your presence on the server (beta feature).
 * **/warn <player: player> [reason: message]**  
   * Issue a warning to a player.
 * **/warnings <player: player>**  
@@ -251,7 +242,7 @@
   * Allows access to "gamerules" not available in the base game
 * **/entityinfo [subaction: list]**  
   * Get info about the entity you’re looking at, or list entities by type.
-* **/filterlist <filter: ops|default|offline|online|muted|banned|ipbanned|vanished>**  
+* **/filterlist <filter: ops|default|offline|online|muted|banned|ipbanned>**  
   * List players filtered by category.
 * **/levelscores <subaction: save|load|list|delete> [name: string]**  
   * Save/load/delete scoreboard snapshots as JSON files.
