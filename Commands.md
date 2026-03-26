@@ -23,14 +23,6 @@
 
 ---
 
-## Inventory
-* **/enderchest <player: player>**  
-  * View another player’s ender chest.
-* **/invsee <player: player>**  
-  * View another player’s inventory.
-
----
-
 ## Item
 * **/enchantforce**  
   * Forcefully apply enchantments to an item.
@@ -246,7 +238,7 @@
   * List players filtered by category.
 * **/levelscores <subaction: save|load|list|delete> [name: string]**  
   * Save/load/delete scoreboard snapshots as JSON files.
-* **/monitor <subaction: server|packets|disable>**  
+* **/monitor <subaction: server|disable>**  
   * Live server performance updates (TPS, MSPT, chunks, entities).
 * **/permissions**  
   * View or manage permissions.
@@ -280,12 +272,6 @@
   * Update resource pack version/UUIDs for clients.
 * **/viewscriptprofiles**  
   * View script CPU performance profiles.
-* **/world create <name: string>**  
-* **/world delete <name: string> [delete_files: bool]**  
-* **/world list**  
-* **/world send <name: string> <player: player>**  
-* **/world cmd <name: string> <command: string>**  
-  * Manage multiple worlds: create, delete, list, send players, or run commands.
 
 ---
 
